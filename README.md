@@ -30,7 +30,7 @@
 ### 🚀 Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask" />
+<img src="https://skillicons.dev/icons?i=spring,flask" />
 </p>
 
 ### 🎨 Frontend
@@ -42,7 +42,7 @@
 ### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### 🤖 AI / ML
